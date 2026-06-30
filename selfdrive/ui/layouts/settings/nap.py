@@ -238,6 +238,14 @@ class NAPLayout(Widget):
       "Force the system to treat this vehicle as a Pre-Autopilot Tesla.",
       enabled=False,
     )
+    
+    self._add_toggle(
+      "RecordAudioFeedback",
+      "Custom Sounds Web Server",
+      "Enable the custom sounds web portal on port 8082 to upload sound files over Wi-Fi.",
+    )
+    
+    
 
     # ── Section 6: Actions ──
     self._all_items.append(section_header_item("Actions"))
